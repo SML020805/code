@@ -164,6 +164,7 @@ static bool parse_score(const char *text, double *score)
     return true;
 }
 
+
 static int find_student(const StudentList *students, const char *id)
 {
     for (size_t i = 0; i < students->count; ++i) {
